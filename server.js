@@ -7,7 +7,7 @@ const PORT = 3000;
 app.get("/", (req, res) => {
     res.json({
         nombre: "Katheryn Paz",
-        cancion_favorita: "Maggots for brains"
+        album_favorito: "Sour",
     });
 });
 
